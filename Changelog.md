@@ -24,7 +24,7 @@ cofh - common.cfg - disabled version checking and generic death messages
 >     B:EnableUpdateNotifications=false
 
 thaumcraft.cfg - changed biome IDs and lowered magical forest density in an attempt to fix RWG integration
->  biomes {
+
 >     # Eerie biome id
 >     I:biome_eerie=201
 
