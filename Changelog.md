@@ -19,8 +19,8 @@ Femtocraft.cfg - Lowered Magnet Tree depth
 cofh - core.cfg
 >     #Set to true to display death messages for any named entity.
 >     B:EnableGenericDeathMessage=false
->     
+>     #Set to true to be informed of non-critical updates. You will still receive critical update > notifications.
+>     B:EnableUpdateNotifications=false
 >  
 >
->  #Set to true to be informed of non-critical updates. You will still receive critical update notifications.
->     B:EnableUpdateNotifications=false
+>  
